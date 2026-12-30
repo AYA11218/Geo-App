@@ -1,0 +1,6 @@
+{
+  "name": "Waymark",
+  "description": "Interactive GPS map for dropping custom saved location markers with categories, notes, local storage, and real-time location tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

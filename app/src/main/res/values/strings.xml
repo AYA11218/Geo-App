@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Waymark</string>
+    <string name="app_tagline">Tap anywhere to save a place</string>
+
+    <!-- GPS Status -->
+    <string name="gps_live">GPS Live</string>
+    <string name="gps_live_accuracy">GPS Live · ±%1$dm</string>
+    <string name="gps_searching">Locating…</string>
+    <string name="gps_paused">Auto-center off</string>
+    <string name="gps_permission_needed">Enable GPS</string>
+    <string name="gps_permission_denied_message">Location access is off. Allow location to track your live position on the map.</string>
+    <string name="gps_unavailable">Waiting for GPS signal</string>
+    <string name="gps_recenter_cd">Center map on my current location</string>
+    <string name="gps_follow_active_cd">Following your live location</string>
+    <string name="action_allow_location">Allow</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_drop_at_gps">Pin here</string>
+
+    <!-- Map Style -->
+    <string name="map_style_cd">Switch map style</string>
+    <string name="map_style_voyager">Street</string>
+    <string name="map_style_topo">Topo</string>
+    <string name="map_style_dark">Night</string>
+    <string name="map_tap_hint">Tap anywhere on the map to drop a pin</string>
+    <string name="map_zoom_in_cd">Zoom in</string>
+    <string name="map_zoom_out_cd">Zoom out</string>
+    <string name="map_osm_attribution">© OpenStreetMap · © CARTO</string>
+
+    <!-- Categories -->
+    <string name="category_all">All</string>
+    <string name="category_ride_guide">Ride Guide</string>
+    <string name="category_gas_station">Gas Station</string>
+    <string name="category_car_parking">Car Parking</string>
+    <string name="category_delivery">Delivery</string>
+    <string name="category_food">Food &amp; Drink</string>
+    <string name="category_landmark">Landmark</string>
+    <string name="category_nature">Nature</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_transit">Transit</string>
+    <string name="category_favorite">Favorite</string>
+
+    <!-- Local Services Modal -->
+    <string name="services_button_cd">Open local services and language guide</string>
+    <string name="language_button_cd">Change language</string>
+
+    <!-- Add / Edit Modal -->
+    <string name="modal_add_title">Save Location</string>
+    <string name="modal_edit_title">Edit Location</string>
+    <string name="field_title_label">Title</string>
+    <string name="field_title_placeholder">e.g. Harbor Overlook</string>
+    <string name="field_title_required">Please enter a title</string>
+    <string name="field_description_label">Description</string>
+    <string name="field_description_placeholder">Add notes, hours, or tips…</string>
+    <string name="field_category_label">Category</string>
+    <string name="field_coordinates_label">Coordinates</string>
+    <string name="action_save_marker">Save Pin</string>
+    <string name="action_update_marker">Update Pin</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+
+    <!-- Marker Detail Modal -->
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_focus_on_map">View on Map</string>
+    <string name="saved_on_format">Saved %1$s</string>
+    <string name="distance_away_meters">%1$dm away</string>
+    <string name="distance_away_km">%1$.1f km away</string>
+    <string name="no_description">No description added yet.</string>
+    <string name="marker_saved_toast">Saved “%1$s”</string>
+    <string name="marker_updated_toast">Updated “%1$s”</string>
+    <string name="marker_deleted_toast">Removed “%1$s”</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Saved Places Sheet -->
+    <string name="saved_places_title">Saved Places</string>
+    <string name="saved_places_button_cd">Open saved places list</string>
+    <string name="saved_places_count_zero">No pins</string>
+    <string name="saved_places_count_one">1 pin</string>
+    <string name="saved_places_count_many">%1$d pins</string>
+    <string name="search_places_placeholder">Search saved places…</string>
+    <string name="clear_search_cd">Clear search</string>
+    <string name="empty_places_title">No saved places yet</string>
+    <string name="empty_places_body">Tap anywhere on the map to drop your first custom marker and save it on this device.</string>
+    <string name="empty_filter_title">No matches in this filter</string>
+    <string name="empty_filter_body">Try another category or clear your search query.</string>
+    <string name="action_clear_filters">Reset filters</string>
+    <string name="action_add_pin_hint">Tap map</string>
+</resources>
